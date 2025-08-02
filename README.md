@@ -1,0 +1,1 @@
+Digash desktop application releases
